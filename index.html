@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="timer-display">
+      <div id="timer">25:00</div>
+    </div>
+    <h2 id="status">Session 1</h2>
+    <div class="settings">
+      <div class="time-control">
+        <p>session time</p>
+        <div class="control-buttons">
+          <button id="session-decrement">-</button>
+          <span id="session-length">25</span> min
+          <button id="session-increment">+</button>
+        </div>
+      </div>
+      <div class="time-control">
+        <p>break time</p>
+        <div class="control-buttons">
+          <button id="break-decrement">-</button>
+          <span id="break-length">5</span> min
+          <button id="break-increment">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="buttons">
+      <button id="start-pause">Start</button>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
